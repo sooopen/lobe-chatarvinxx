@@ -8,20 +8,16 @@ abrak
 abált
 achát
 addig
-adieu
 adoma
 adott
 adutt
-adyas
 adóév
 adóív
-aerob
 afelé
 affin
 affér
 afgán
 afrik
-after
 agapé
 aggat
 aggik
@@ -183,7 +179,6 @@ audio
 audit
 aurát
 autós
-auxin
 avagy
 avizó
 avval
@@ -281,7 +276,6 @@ blokk
 blues
 blöff
 blöki
-bobby
 bocsi
 bodor
 bodza
@@ -320,9 +314,7 @@ boszi
 botol
 botor
 botos
-botox
 botoz
-boyos
 bozon
 bozót
 brahi
@@ -416,7 +408,6 @@ bódít
 bógni
 bóher
 bókol
-bórax
 bóvli
 bödön
 böfög
@@ -503,7 +494,6 @@ cirkó
 cirok
 citál
 civil
-clown
 codec
 colon
 colos
@@ -578,7 +568,6 @@ cujka
 cukor
 cumiz
 curie
-curry
 cuvée
 cáfol
 cárnő
@@ -637,7 +626,6 @@ derék
 derít
 derül
 derűs
-detox
 dettó
 devla
 devon
@@ -675,7 +663,6 @@ dongó
 donna
 donor
 dotál
-doyen
 drapp
 drill
 droid
@@ -912,9 +899,6 @@ ettől
 evett
 evező
 evvel
-exlex
-exnej
-extra
 ezred
 ezrek
 ezren
@@ -970,7 +954,6 @@ fault
 fauna
 favár
 faváz
-faxol
 fazon
 fazék
 faágy
@@ -1034,7 +1017,6 @@ fitos
 fitty
 fiunk
 fivér
-fixál
 fizet
 fiáék
 fióka
@@ -1104,7 +1086,6 @@ frász
 fuccs
 fugáz
 fukar
-funky
 furat
 furkó
 fuser
@@ -1112,7 +1093,6 @@ futam
 futár
 fuvar
 fuvat
-fuzzy
 fácán
 fájat
 fájul
@@ -1122,7 +1102,6 @@ fásli
 fásul
 fásít
 fátum
-fáyas
 fázik
 fázis
 féder
@@ -1237,7 +1216,6 @@ főleg
 főlek
 főnek
 főnie
-főnix
 főnéd
 főnék
 főnél
@@ -1310,8 +1288,6 @@ golyó
 gomba
 gonád
 gorál
-gouda
-goyai
 gramm
 grand
 griff
@@ -1432,7 +1408,6 @@ hanem
 hanga
 hanta
 hanti
-hapax
 hapci
 hapsi
 harag
@@ -1470,7 +1445,6 @@ helyi
 helyt
 hemin
 henna
-henry
 henye
 hepaj
 herba
@@ -1488,8 +1462,6 @@ hever
 heves
 hevít
 hevül
-hexán
-hexóz
 hibás
 hibáz
 hidak
@@ -1551,7 +1523,6 @@ hurka
 hurok
 hurrá
 hurut
-husky
 huzal
 huzam
 huzat
@@ -1571,7 +1542,6 @@ hárem
 hárfa
 három
 hárul
-hárys
 hárít
 hátak
 hátal
@@ -1721,7 +1691,6 @@ imágó
 imázs
 imént
 imígy
-index
 indit
 indok
 indol
@@ -1838,7 +1807,6 @@ jogsi
 jogág
 joker
 jotta
-joule
 juhar
 jukka
 jungi
@@ -2190,7 +2158,6 @@ kívül
 kóbor
 kócol
 kócos
-kódex
 kódol
 kófic
 kókad
@@ -2287,7 +2254,6 @@ kőzet
 labda
 labor
 ladik
-ladys
 lagzi
 lajbi
 lakat
@@ -2308,7 +2274,6 @@ lapát
 lapít
 laska
 lassú
-latex
 latin
 latol
 lator
@@ -2373,7 +2338,6 @@ liszt
 liter
 lityi
 livré
-lixóz
 lizin
 lobbi
 lobog
@@ -2402,7 +2366,6 @@ lunda
 lurkó
 lusta
 lutri
-luxus
 lycra
 lábad
 lábak
@@ -2642,8 +2605,6 @@ mirha
 misna
 miséz
 mivel
-mixel
-mixer
 miénk
 miért
 mióma
@@ -2696,7 +2657,6 @@ murok
 murva
 mutat
 muter
-mutex
 mutyi
 mutál
 mágia
@@ -2823,7 +2783,6 @@ nevel
 neves
 nevet
 nevez
-nexus
 nihil
 nimfa
 nincs
@@ -3119,7 +3078,6 @@ pisál
 pitiz
 pitli
 piton
-pixel
 pizsi
 pizza
 pióca
@@ -3127,7 +3085,6 @@ placc
 plakk
 platt
 plató
-plexi
 plusz
 pláne
 pláza
@@ -3177,7 +3134,6 @@ procc
 profi
 progi
 proli
-proxy
 préda
 préri
 príma
@@ -3274,14 +3230,12 @@ púpoz
 púzik
 püfög
 püföl
-queer
 rabbi
 rabló
 rabnő
 rabol
 racka
 radar
-radix
 radon
 radír
 rafia
@@ -3325,7 +3279,6 @@ reked
 rektó
 remeg
 remek
-remix
 remél
 remíz
 rence
@@ -3630,7 +3583,6 @@ spiné
 spion
 spori
 sport
-spray
 sprőd
 spuri
 spájz
@@ -3679,8 +3631,6 @@ szerb
 szerv
 szesz
 szett
-szexi
-szext
 szike
 szikh
 szila
@@ -3879,7 +3829,6 @@ tatus
 tatyó
 tatár
 tavak
-taxis
 teafa
 teafű
 tegez
@@ -3900,7 +3849,6 @@ telek
 telel
 telem
 telep
-telex
 telik
 telje
 telne
@@ -3995,7 +3943,6 @@ torzs
 torzó
 totem
 totál
-toxin
 trade
 trafó
 trapp
@@ -4235,7 +4182,6 @@ varga
 varjú
 varró
 varsa
-varyi
 varég
 vasak
 vasal
@@ -4430,13 +4376,6 @@ vótum
 vödör
 völgy
 vörös
-weber
-xenon
-xerox
-xilit
-xilol
-xilóz
-xénia
 zabla
 zabol
 zabos
